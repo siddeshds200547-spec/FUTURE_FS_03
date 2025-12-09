@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Example: CSS variables populated by AI color tokens */
+:root{
+  --ai-primary: #0ea5a4;
+  --ai-secondary: #7c3aed;
+}
+
+body{
+  background: white;
+}
